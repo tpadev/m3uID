@@ -286,3 +286,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957
 
 #EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/lge/linear_channel/anamorphic-logo/400x200/lg1_400x200_white_1.png" group-title="EXTRAS",LG 1 +1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=1187
+
+#EXTINF:-1 group-title="EXTRAS",letsgo39
+https://xrfcm3jr936.sssrr.org/sora/315900992/ai9vSmhsdlRZUktyOHNFaWdkbEluMU5ueDRGTk43ZFEzSE1rajYrTnB1KzBsL05RWlE
